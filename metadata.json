@@ -1,0 +1,6 @@
+{
+  "name": "PathProof",
+  "description": "Discover career roadmaps, real human mentor proof, and company internships tailored to your school board, scores, and goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
